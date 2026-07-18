@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #B915FF;
+  --bg: #FFFFFF;
+  --bg-secondary: #FAFAFA;
+  --text-primary: #111111;
+  --text-secondary: #6B7280;
+  --border: #E5E7EB;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+}
+
+::selection {
+  background: rgba(185, 21, 255, 0.2);
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(229, 231, 235, 0.6);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #111111 20%, #B915FF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E7EB;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B915FF;
+}
+
+/* Soft gradient mesh background helper */
+.mesh-bg {
+  background-image: radial-gradient(circle at 20% 20%, rgba(185,21,255,0.08), transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(185,21,255,0.10), transparent 45%),
+    radial-gradient(circle at 50% 80%, rgba(185,21,255,0.06), transparent 50%);
+}
